@@ -11,7 +11,7 @@ export default function HomePage() {
             <h1>PAM</h1>
            </div>
         
-          <nav>
+          <nav className="hero-nav">
             <ul>
               <li><NavLink to={"facile"}> Facile </NavLink></li>
               <li><NavLink to={"medio"}> Medio </NavLink></li>
