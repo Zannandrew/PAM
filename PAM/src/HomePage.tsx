@@ -1,27 +1,34 @@
 import { NavLink } from "react-router-dom";
+type HomePageProps = {
+  onLivello: (percorso: string) => void;
+};
 
-export default function HomePage() {
+export default function HomePage({onLivello}: HomePageProps) {
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <div className="hero-title" >
-        
-            <h1>PAM</h1>
-           </div>
-        
-          <nav className="hero-nav">
-            <ul>
-              <li><NavLink to={"facile"}> Facile </NavLink></li>
-              <li><NavLink to={"medio"}> Medio </NavLink></li>
-              <li><NavLink to={"difficile"}> Difficile </NavLink></li>
-            </ul>
-          </nav>
-          
-        </div>
-        </section>
-    </>
-    )
+    <section id="center">
+      <div className="hero">
+
+        <h1 className="hero-title">PAM</h1>
+
+        <nav className="hero-nav">
+
+          <button type="button" onClick={() => onLivello("/facile")}>
+            facile
+          </button>
+
+          <button type="button" onClick={() => onLivello("/medio")}>
+            medio
+          </button>
+
+          <button type="button" onClick={() => onLivello("/difficile")}>
+            difficile
+          </button>
+
+        </nav>
+      </div>
+    </section>
+  );
 }
+
 
